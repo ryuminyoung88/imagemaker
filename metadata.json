@@ -1,0 +1,5 @@
+{
+  "name": "[업스쿨] 시니어 롱폼 AI이미지 메이커",
+  "description": "An AI system to generate consistent, DSLR-style, hyper-realistic images for Korean senior long-form video content. It focuses on character consistency, Korean backgrounds, and professional camera aesthetics.",
+  "requestFramePermissions": []
+}
